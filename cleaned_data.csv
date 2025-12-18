@@ -1,0 +1,33 @@
+PatientID,Name,Age,Gender,BloodGroup,Diagnosis,Department,Doctor,AdmissionDate,DischargeDate,BillAmount,InsuranceProvider,PolicyNumber,City,State,Country,ContactNumber,Status
+1,Rahul,45.0,Male,O+,Diabetes,Endocrinology,Dr. Mehta,12-01-2023,18-01-2023,56000.0,HDFC,SH12345,Mumbai,MH,India,9876543210,Discharged
+2,Priya,32.0,Female,A+,Fever,General Medicine,Dr. Singh,05-02-2023,07-02-2023,12000.0,HDFC,HDFC1111,Delhi,DL,India,9876501234,Discharged
+3,Amit,38.5,Male,B+,Hypertension,Cardiology,Dr. Rao,10-03-2023,02-03-2023,45000.0,HDFC,HDFC9988,Pune,MH,India,9876598765,Admitted
+4,Neha,29.0,Female,O-,Migraine,Neurology,Dr. Sharma,15-04-2023,17-04-2023,18000.0,ICICI,IC44321,Mumbai,MH,India,9876512345,Discharged
+5,Suresh,60.0,Male,AB+,Heart Attack,Cardiology,Dr. Rao,01-12-2022,15-12-2022,250000.0,LIC,LIC8899,Bangalore,KA,India,9876509876,Discharged
+6,Rina,27.0,Female,A-,Fracture,Cardiology,Dr. Mehta,11-05-2023,20-05-2023,78000.0,StarHealth,SH67890,Ahmedabad,MH,India,9876540000,Discharged
+7,Manoj,52.0,Male,O+,Diabetes,Endocrinology,Dr. Mehta,03-06-2023,02-03-2023,54000.0,HDFC,HDFC1111,Mumbai,MH,India,9876599999,Admitted
+8,Kavita,34.0,Female,B-,Thyroid,Endocrinology,Dr. Mehta,25-01-2023,28-01-2023,24000.0,HDFC,HDFC1111,Pune,MH,India,9876501111,Discharged
+9,Rohit,38.5,Male,O+,Back Pain,Orthopedics,Dr. Patel,18-02-2023,22-02-2023,35000.0,ICICI,IC55667,Delhi,DL,India,9876511111,Discharged
+10,Anjali,23.0,Female,A+,Diabetes,General Medicine,Dr. Singh,01-03-2023,03-03-2023,9000.0,HDFC,HDFC1111,Mumbai,DL,India,9876522222,Discharged
+11,Vikas,36.0,Male,AB-,Kidney Stone,Urology,Dr. Mehta,09-04-2023,14-04-2023,67000.0,StarHealth,SH33333,Jaipur,RJ,India,9876533333,Discharged
+12,Poonam,48.0,Female,O+,Arthritis,Orthopedics,Dr. Patel,19-05-2023,26-05-2023,52000.0,LIC,LIC7777,Mumbai,MH,India,9876544444,Discharged
+13,Karan,55.0,Male,A+,Stroke,Cardiology,Dr. Sharma,10-06-2023,02-03-2023,180000.0,HDFC,HDFC2222,Chandigarh,CH,India,9876555555,Admitted
+14,Meena,39.0,Female,B+,Diabetes,Pulmonology,Dr. Iyer,14-02-2023,20-02-2023,46000.0,HDFC,IC99999,Chennai,TN,India,9876566666,Discharged
+15,Arun,28.0,Male,O-,Appendicitis,Surgery,Dr. Joshi,07-01-2023,12-01-2023,88000.0,StarHealth,SH55555,Mumbai,MH,India,9876577777,Discharged
+16,Divya,38.5,Female,A+,Pregnancy,Gynecology,Dr. Verma,18-03-2023,25-03-2023,120000.0,LIC,LIC2222,Indore,MP,India,9876588888,Discharged
+17,Sanjay,65.0,Male,O+,Cancer,Oncology,Dr. Bose,20-11-2022,02-03-2023,350000.0,HDFC,HDFC7777,Kolkata,WB,India,9876590000,Admitted
+18,Nisha,26.0,Female,B+,Food Poisoning,General Medicine,Dr. Singh,03-04-2023,05-04-2023,11000.0,HDFC,HDFC1111,Delhi,DL,India,9876502222,Discharged
+19,Ajay,47.0,Male,AB+,Diabetes,Hepatology,Dr. Nair,08-05-2023,16-05-2023,95000.0,HDFC,IC12121,Kochi,KL,India,9876513333,Discharged
+20,Rekha,54.0,Female,O+,Hypertension,Cardiology,Dr. Rao,01-06-2023,02-03-2023,60000.0,LIC,LIC9999,Mumbai,MH,India,9876524444,Admitted
+21,Imran,38.5,Male,A-,COVID-19,Pulmonology,Dr. Iyer,15-09-2022,30-09-2022,140000.0,StarHealth,SH8888,Hyderabad,TS,India,9876535555,Discharged
+22,Sunita,42.0,Female,B-,Migraine,Cardiology,Dr. Sharma,27-02-2023,02-03-2023,26000.0,ICICI,IC23232,Bhopal,MP,India,9876546666,Discharged
+23,Deepak,38.0,Male,O+,Back Pain,Orthopedics,Dr. Patel,10-03-2023,15-03-2023,33000.0,HDFC,HDFC1111,Pune,MH,India,9876557777,Discharged
+24,Alka,50.0,Female,A+,Diabetes,Endocrinology,Dr. Mehta,20-04-2023,02-03-2023,54000.0,HDFC,HDFC5555,Mumbai,MH,India,9876568888,Admitted
+25,Harish,29.0,Male,B+,Fracture,Orthopedics,Dr. Patel,02-05-2023,09-05-2023,49000.0,StarHealth,SH12121,Surat,GJ,India,9876579999,Discharged
+26,Kriti,35.0,Female,O-,Anemia,Hematology,Dr. Das,18-01-2023,22-01-2023,22000.0,LIC,LIC3333,Patna,BR,India,9876580000,Discharged
+27,Naresh,38.5,Male,A+,Heart Disease,Cardiology,Dr. Mehta,05-10-2022,02-03-2023,210000.0,HDFC,HDFC8888,Noida,UP,India,9876591111,Admitted
+28,Payal,24.0,Female,B+,UTI,Urology,Dr. Khan,05-06-2023,08-06-2023,16000.0,ICICI,IC45454,Gurgaon,MH,India,9876503333,Discharged
+29,Ramesh,70.0,Male,O+,Pneumonia,Pulmonology,Dr. Iyer,02-01-2023,14-01-2023,98000.0,LIC,LIC4444,Shimla,HP,India,9876514444,Discharged
+30,Shalini,37.0,Female,A-,Gallstones,Surgery,Dr. Joshi,08-02-2023,15-02-2023,102000.0,StarHealth,SH6666,Udaipur,RJ,India,9876525555,Discharged
+31,Raj,44.0,Male,AB-,Kidney Failure,Cardiology,Dr. Sen,21-03-2023,02-03-2023,275000.0,HDFC,HDFC9999,Ranchi,MH,India,9876536666,Admitted
+32,Pallavi,38.5,Female,O+,Fever,General Medicine,Dr. Singh,11-04-2023,13-04-2023,10000.0,HDFC,HDFC1111,Delhi,DL,India,9876547777,Discharged
